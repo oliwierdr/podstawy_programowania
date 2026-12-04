@@ -1,4 +1,4 @@
-https://www.codewars.com/kata/5a2be17aee1aaefe2a000151/train/cpp //link
+https://www.codewars.com/kata/5a2be17aee1aaefe2a000151/train/cpp // <link>
 #include <vector>
 
 int arrayPlusArray(std::vector<int> a, std::vector<int> b) {
