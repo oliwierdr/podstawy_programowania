@@ -1,4 +1,4 @@
-https://www.codewars.com/kata/576bb71bbbcf0951d5000044/train/cpp //link
+https://www.codewars.com/kata/576bb71bbbcf0951d5000044/train/cpp // <link>
 #include <vector>
 
 std::vector<int> countPositivesSumNegatives(std::vector<int> input) {
