@@ -1,4 +1,4 @@
-https://www.codewars.com/kata/5601409514fc93442500010b/train/cpp //link
+https://www.codewars.com/kata/5601409514fc93442500010b/train/cpp // <link>
 #include <vector>
 bool betterThanAverage(std::vector<int> classPoints, int yourPoints) {
   long long sum = 0;
