@@ -1,4 +1,4 @@
-https://www.codewars.com/kata/5715eaedb436cf5606000381/train/cpp //link
+https://www.codewars.com/kata/5715eaedb436cf5606000381/train/cpp // <link>
 #include <vector>
 
 int positive_sum(const std::vector<int>& vec) {
