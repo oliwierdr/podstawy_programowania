@@ -1,4 +1,4 @@
-https://www.codewars.com/kata/576b93db1129fcf2200001e6/train/cpp //link
+https://www.codewars.com/kata/576b93db1129fcf2200001e6/train/cpp // <link>
 #include<vector>
 #include<algorithm>
 
